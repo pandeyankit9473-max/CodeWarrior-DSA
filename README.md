@@ -537,6 +537,7 @@
 | [0200-number-of-islands](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
+| [2076-process-restricted-friend-requests](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
@@ -544,6 +545,7 @@
 | [0210-course-schedule-ii](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
+| [2076-process-restricted-friend-requests](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
