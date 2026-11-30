@@ -51,6 +51,7 @@
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1539-kth-missing-positive-number](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1539-kth-missing-positive-number) |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -537,6 +538,7 @@
 | [0200-number-of-islands](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -545,6 +547,7 @@
 | [0210-course-schedule-ii](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
@@ -563,4 +566,20 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3934-smallest-unique-subarray) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
