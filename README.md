@@ -52,6 +52,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1539-kth-missing-positive-number](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1539-kth-missing-positive-number) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -469,6 +470,7 @@
 | [0572-subtree-of-another-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0572-subtree-of-another-tree) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
@@ -557,6 +559,7 @@
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [2076-process-restricted-friend-requests](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -610,4 +613,16 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
