@@ -4,7 +4,7 @@ public:
         
         unordered_map<int,vector<int>>adj;
         unordered_map<int,int>deg;
-        for(auto it:pairs){
+        for(auto &it:pairs){
             int u=it[0];
             int v=it[1];
             adj[u].push_back(v);
@@ -13,7 +13,7 @@ public:
             
         }
         int start=pairs[0][0];
-        for(auto it: deg){
+        for(auto &it: deg){
             if(it.second==1){
                 start=it.first;
                 break;
