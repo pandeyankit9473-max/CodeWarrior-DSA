@@ -132,6 +132,7 @@
 | [0678-valid-parenthesis-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0678-valid-parenthesis-string) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
@@ -140,6 +141,7 @@
 | [0410-split-array-largest-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0410-split-array-largest-sum) |
 | [0678-valid-parenthesis-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0678-valid-parenthesis-string) |
 | [1903-largest-odd-number-in-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Prefix Sum
@@ -216,6 +218,7 @@
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1903-largest-odd-number-in-string) |
 | [2000-reverse-prefix-of-word](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2000-reverse-prefix-of-word) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
