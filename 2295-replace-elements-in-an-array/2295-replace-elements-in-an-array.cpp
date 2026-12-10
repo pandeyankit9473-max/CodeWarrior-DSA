@@ -9,7 +9,7 @@ public:
         for(auto &it: operations){
             int idx=mpp[it[0]];
             nums[idx]=it[1];
-            mpp.erase(it[0]);
+           
             mpp[it[1]]=idx;
         }
         return nums;
