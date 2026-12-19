@@ -52,6 +52,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1539-kth-missing-positive-number](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1539-kth-missing-positive-number) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -219,6 +220,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1903-largest-odd-number-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -252,6 +254,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0876-middle-of-the-linked-list](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2000-reverse-prefix-of-word) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3884-first-matching-character-from-both-ends) |
