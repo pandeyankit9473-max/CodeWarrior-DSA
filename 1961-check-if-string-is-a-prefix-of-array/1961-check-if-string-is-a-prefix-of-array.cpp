@@ -7,10 +7,7 @@ public:
         for(int i=0;i<n;i++){
             str+=words[i];
             if(str==s) return true;
-            if(!s.contains(str)){
-                flag =false;
-                break;
-            } 
+            
         }
         return false;
     }
