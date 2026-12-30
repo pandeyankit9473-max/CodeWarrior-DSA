@@ -461,6 +461,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0572-subtree-of-another-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -486,6 +487,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0572-subtree-of-another-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -505,6 +507,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0463-island-perimeter](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
+| [0662-maximum-width-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
 | [0994-rotting-oranges](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -527,6 +530,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0572-subtree-of-another-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## DP on Trees
