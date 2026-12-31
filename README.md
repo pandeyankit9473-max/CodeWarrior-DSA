@@ -580,6 +580,7 @@
 | [0547-number-of-provinces](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0684-redundant-connection) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
