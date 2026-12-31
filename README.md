@@ -220,6 +220,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0451-sort-characters-by-frequency](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0678-valid-parenthesis-string) |
+| [0686-repeated-string-match](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0796-rotate-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -375,6 +376,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0572-subtree-of-another-tree) |
+| [0686-repeated-string-match](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0686-repeated-string-match) |
 | [0796-rotate-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0796-rotate-string) |
 ## Heap (Priority Queue)
 |  |
@@ -652,4 +654,16 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Z Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
