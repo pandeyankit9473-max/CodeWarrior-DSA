@@ -242,6 +242,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3931-check-adjacent-digit-differences](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3931-check-adjacent-digit-differences) |
 | [3983-subsequence-after-one-replacement](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
