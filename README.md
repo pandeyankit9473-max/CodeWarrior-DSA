@@ -54,6 +54,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1539-kth-missing-positive-number](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1539-kth-missing-positive-number) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -139,6 +140,7 @@
 | [0678-valid-parenthesis-string](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/0678-valid-parenthesis-string) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
