@@ -4,7 +4,6 @@ public:
         int n=s.length();
         set<int>st;
         vector<int>ans;
-        sort(s.begin(),s.end());
         for(int i=0;i<n;i++){
             if(isdigit(s[i])){
                 st.insert(s[i]-'0');
