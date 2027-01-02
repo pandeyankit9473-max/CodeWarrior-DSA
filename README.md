@@ -97,6 +97,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1539-kth-missing-positive-number](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1539-kth-missing-positive-number) |
+| [3932-count-k-th-roots-in-a-range](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3932-count-k-th-roots-in-a-range) |
 | [3934-smallest-unique-subarray](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -127,6 +128,7 @@
 | [1922-count-good-numbers](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/1922-count-good-numbers) |
 | [3360-stone-removal-game](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3932-count-k-th-roots-in-a-range](https://github.com/pandeyankit9473-max/CodeWarrior-DSA/tree/master/3932-count-k-th-roots-in-a-range) |
 ## Dynamic Programming
 |  |
 | ------- |
